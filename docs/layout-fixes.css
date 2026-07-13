@@ -1,0 +1,25 @@
+/* Keep all wide-screen elements aligned to the same content grid. */
+:root{--content-edge:max(32px,calc((100vw - 1200px)/2))}
+
+.nav.shell{
+  inset:0 auto auto 50%;
+  width:min(1200px,calc(100% - 64px));
+  transform:translateX(-50%);
+}
+
+.hero .survey-card{right:var(--content-edge)}
+.hero .side-word{right:calc(var(--content-edge) - 25px)}
+.contact-ring{right:calc(var(--content-edge) + 22px)}
+.footer{padding-left:var(--content-edge);padding-right:var(--content-edge)}
+
+/* Decorative diagrams keep their center instead of drifting with viewport width. */
+.radar{width:100%;max-width:510px;justify-self:end}
+.radar:after{left:24%;top:24%}
+
+@media(max-width:760px){
+  :root{--content-edge:20px}
+  .nav.shell{width:calc(100% - 40px)}
+  .hero .survey-card,.hero .side-word{display:none}
+  .contact-ring{right:-230px}
+  .radar{max-width:none;justify-self:stretch}
+}

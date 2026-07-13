@@ -1,0 +1,6 @@
+/* Remove nonessential decorative copy from visual effects. */
+.contact-ring:after{content:none}
+
+/* Decorative orbit must never cover the collaboration controls. */
+.contact > .shell{position:relative;z-index:2}
+.contact-ring,.contact-ring::before,.contact-ring::after{pointer-events:none}
