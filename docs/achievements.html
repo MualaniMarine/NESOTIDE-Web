@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="寻屿逐汐 NESOTIDE 的系统与工具成果，涵盖海洋预报、场馆运维、传感器监测、珊瑚照明和盐度计算。" />
+    <title>成果列表｜寻屿逐汐 NESOTIDE</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav shell">
+      <a class="brand" href="index.html" aria-label="寻屿逐汐首页"><span class="mark" aria-hidden="true">汐</span><span>寻屿逐汐 <i lang="en">NESOTIDE</i></span></a>
+      <button class="menu-toggle" aria-label="主导航菜单" aria-controls="site-navigation" aria-expanded="false">菜单</button>
+      <nav id="site-navigation" aria-label="主导航">
+        <a href="about.html">关于寻屿逐汐</a>
+        <a href="services.html">业务体系</a>
+        <a href="research.html">技术与研究</a>
+        <a href="cases.html">项目案例</a>
+        <a class="active" aria-current="page" href="achievements.html">成果列表</a>
+        <a class="nav-cta" href="contact.html">合作咨询</a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="shell">
+          <p class="eyebrow" lang="en">NESOTIDE SYSTEMS &amp; TOOLS</p>
+          <h1>成果列表</h1>
+          <p>从潮汐预报和天然海水取水，到场馆运维、环境监测与珊瑚照明，这些是寻屿逐汐围绕海洋观测与养殖实践开发的系统和工具。</p>
+        </div>
+      </section>
+      <div class="page-content shell achievements">
+        <section aria-labelledby="platforms">
+          <h2 id="platforms">海洋观测与场馆运维</h2>
+          <div class="achievement-grid">
+            <article class="detail-card achievement-card" id="oceanscope">
+              <p class="achievement-category">海洋预报与取水辅助</p>
+              <h3>海序 <span lang="en">OceanScope</span></h3>
+              <p>归档涠洲岛潮汐和南海海温、盐度、海流、海浪及生态预报。结合潮位和海况筛选天然海水取水时段，为现场判断提供参考。</p>
+            </article>
+            <article class="detail-card achievement-card" id="aquariumops">
+              <p class="achievement-category">场馆综合运维</p>
+              <h3 lang="en">AquariumOps</h3>
+              <p>在同一平台记录设备维保、科研、日常养殖、接待和场馆运营。集中管理设备档案、仪器使用、投喂、水质与用电记录。</p>
+            </article>
+            <article class="detail-card achievement-card" id="aquapulse">
+              <p class="achievement-category">局域网环境监测</p>
+              <h3>水脉 <span lang="en">AquaPulse</span></h3>
+              <p>通过米家中枢采集传感器属性和事件，按设备、房间和指标查看历史曲线、查询记录并导出数据。</p>
+            </article>
+          </div>
+        </section>
+        <section aria-labelledby="lighting">
+          <h2 id="lighting">珊瑚照明</h2>
+          <div class="achievement-grid">
+            <article class="detail-card achievement-card" id="thaloconsole">
+              <p class="achievement-category">局域网灯具控制台</p>
+              <h3 lang="en">ThaloConsole</h3>
+              <p>发现与分组管理 Noo-Psyche 灯具，读取和批量下发照明曲线，并在三维缸体预览中查看灯位和估算光照分布。</p>
+              <a class="achievement-link" href="https://github.com/MualaniMarine/ThaloConsole" aria-label="查看 ThaloConsole 的 GitHub 项目">查看项目</a>
+            </article>
+            <article class="detail-card achievement-card" id="thalostudio">
+              <p class="achievement-category">浏览器灯光曲线编辑器</p>
+              <h3 lang="en">ThaloStudio</h3>
+              <p>编排 Noo-Psyche 灯具全天六通道照明曲线，预览日出日落变化，通过二维码和配置文件保存、分享或复用方案。</p>
+              <a class="achievement-link" href="https://github.com/MualaniMarine/ThaloStudio" aria-label="查看 ThaloStudio 的 GitHub 项目">查看项目</a>
+            </article>
+            <article class="detail-card achievement-card" id="thalopliot">
+              <p class="achievement-category">Android 灯具控制</p>
+              <h3 lang="en">ThaloPliot</h3>
+              <p>Noo-Psyche 灯具的 Android 控制项目，支持读取设备配置、编辑全天照明曲线和手动调光。</p>
+              <a class="achievement-link" href="https://github.com/MualaniMarine/ThaloPliot" aria-label="查看 ThaloPliot 的 GitHub 项目">查看项目</a>
+            </article>
+            <article class="detail-card achievement-card" id="betterkeloray">
+              <p class="achievement-category">四通道定时与蓝牙控制</p>
+              <h3 lang="en">BetterKeloray</h3>
+              <p>为 Keloray 灯具编排四通道定时，预览相对出光，并通过 Android 或 Windows 蓝牙工具管理已入网灯具的定时配置。</p>
+            </article>
+          </div>
+        </section>
+        <section aria-labelledby="water-tools">
+          <h2 id="water-tools">水质计算</h2>
+          <div class="achievement-grid">
+            <article class="detail-card achievement-card" id="salinity-toolkit">
+              <p class="achievement-category">海水盐度工具</p>
+              <h3>盐度计算器 <span lang="en">Salinity Toolkit</span></h3>
+              <p>在浏览器中换算比重与盐度，按温度和比重计校准报告修正读数，估算补水、换水和加盐用量。</p>
+              <a class="achievement-link" href="https://github.com/MualaniMarine/Salinity-Toolkit" aria-label="查看盐度计算器的 GitHub 项目">查看项目</a>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="footer shell">
+      <a class="brand" href="index.html"><span class="mark" aria-hidden="true">汐</span><span>寻屿逐汐 <i lang="en">NESOTIDE</i></span></a>
+      <p>寻屿逐汐（广西）海洋产业发展有限公司</p>
+      <p>© 2026 NESOTIDE</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

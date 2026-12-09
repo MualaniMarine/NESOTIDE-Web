@@ -1,0 +1,78 @@
+.achievements > section + section {
+  margin-top: clamp(3rem, 7vw, 5.5rem);
+}
+
+.achievements > section > h2 {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+}
+
+.achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.125rem;
+}
+
+.achievement-card {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  scroll-margin-top: 1.5rem;
+}
+
+.achievement-card:target {
+  border-color: #008985;
+  box-shadow: 0 0 0 3px #d1efeb;
+}
+
+.achievement-card .achievement-category {
+  margin: 0 0 .5rem;
+  color: #007477;
+  font-size: .875rem;
+  font-weight: 700;
+}
+
+.achievement-card h3 {
+  margin: 0 0 .75rem;
+  font-size: clamp(1.125rem, 2vw, 1.375rem);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.achievement-card h3 a {
+  color: inherit;
+  text-underline-offset: .25em;
+  text-decoration-color: #8ebebb;
+}
+
+.achievement-card h3 a:hover {
+  color: #007477;
+}
+
+.achievement-card p:not(.achievement-category) {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.achievement-link {
+  align-self: start;
+  margin-top: auto;
+  padding-top: 1rem;
+  color: #007477;
+  font-size: .875rem;
+  font-weight: 700;
+  text-underline-offset: .25em;
+}
+
+@media (max-width: 980px) {
+  .achievement-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .achievement-grid {
+    grid-template-columns: 1fr;
+  }
+}

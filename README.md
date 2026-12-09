@@ -1,6 +1,6 @@
-# 礁谱官网
+# 寻屿逐汐 NESOTIDE 官网
 
-静态品牌官网，内容基于《礁谱品牌与官网内容手册》。
+寻屿逐汐（广西）海洋产业发展有限公司的静态官网。系统和工具成果集中在 [`docs/achievements.html`](docs/achievements.html)。
 
 ## GitHub Pages 部署
 
