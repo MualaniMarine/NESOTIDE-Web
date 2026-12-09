@@ -7,8 +7,6 @@
   transform:translateX(-50%);
 }
 
-.hero .survey-card{right:var(--content-edge)}
-.hero .side-word{right:calc(var(--content-edge) - 25px)}
 .contact-ring{right:calc(var(--content-edge) + 22px)}
 .footer{padding-left:var(--content-edge);padding-right:var(--content-edge)}
 
@@ -19,7 +17,6 @@
 @media(max-width:760px){
   :root{--content-edge:20px}
   .nav.shell{width:calc(100% - 40px)}
-  .hero .survey-card,.hero .side-word{display:none}
   .contact-ring{right:-230px}
   .radar{max-width:none;justify-self:stretch}
 }
