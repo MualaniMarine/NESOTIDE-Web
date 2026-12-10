@@ -3,7 +3,8 @@
   white-space: nowrap;
 }
 
-.footer .footer-company p {
+.footer .footer-company,
+.footer .footer-copyright {
   margin: 0;
   font-family: inherit;
   font-size: .875rem;
@@ -11,12 +12,16 @@
   letter-spacing: normal;
 }
 
-.footer .footer-company p + p {
-  margin-top: .25rem;
-}
-
 @media (min-width: 761px) {
   .nav nav {
     gap: clamp(12px, 2.35vw, 30px);
+  }
+
+  .footer {
+    column-gap: 1.25rem;
+  }
+
+  .footer .footer-copyright {
+    text-align: right;
   }
 }
