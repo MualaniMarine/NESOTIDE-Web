@@ -3,6 +3,18 @@
   white-space: nowrap;
 }
 
+.footer .footer-company p {
+  margin: 0;
+  font-family: inherit;
+  font-size: .875rem;
+  line-height: 1.5;
+  letter-spacing: normal;
+}
+
+.footer .footer-company p + p {
+  margin-top: .25rem;
+}
+
 @media (min-width: 761px) {
   .nav nav {
     gap: clamp(12px, 2.35vw, 30px);
